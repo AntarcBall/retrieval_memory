@@ -1,0 +1,6 @@
+{
+  "Fruits": ["apple", "banana", "strawberry", "orange", "grape"],
+  "Vegetables": ["carrot", "spinach", "cucumber", "tomato", "potato"],
+  "Meat": ["beef", "pork", "chicken", "lamb"],
+  "Drinks": ["water", "juice", "coffee", "tea", "milk"]
+}
